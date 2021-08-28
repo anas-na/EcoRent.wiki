@@ -8,4 +8,5 @@
 | GET         | SubCategories| GET  | /categories/subcategories |
 | GET         | SubCategories| GET  | /categories/subcategories/:id |
 | POST        | SubCategories | CREATE | /categories/subcategories |
+| PUT         | SubCategories | UPDATE | /categories/subcategories/:id |
 | DELETE      | SubCategories | DESTROY |	/categories/subcategories/:id |
