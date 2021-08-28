@@ -1,3 +1,5 @@
+### Renting App
+
 A web platform for sharing products on an as-needed basis. Similar to Bag, Borrow or Steal & Mooch. Individuals sometimes need items that are either too expensive, too cumbersome, or too ____ to maintain on an ongoing basis. Thus, they may want to utilize it on a case-by-case basis. We’re proposing a platform that would facilitate a sharing economy across multiple markets which makes having the things you need, just a click away. 
 
 Please provide a detailed description of the app here. Map out how the app solves the problem described in Section I. You should also include:
