@@ -10,11 +10,12 @@
 ### categories
 | Column Name	| Datatype	| Constraints |
 | ------------- | ------------- | ----------- |
-| make	| TEXT	| not null | 
-| model	| TEXT	| not null |
-| year	| INT	| not null |
-| mileage| INT	| |
-| color	| TEXT	| |
-| vin	| VARCHAR(55)	| not null |
-| doors	| INT	| |
-| transmission	| ENUM	| [manual, automatic] |
+| name	| TEXT	| not null | 
+
+### categories/subcategories
+| Column Name	| Datatype	| Constraints |
+| ------------- | ------------- | ----------- |
+| name	| TEXT	| not null | 
+| description	| TEXT	| not null |
+| location	| TEXT	| not null |
+| price | INT	| not null |
