@@ -5,11 +5,11 @@ Describe Version 1 of the app that you plan to build
 Break down the project into feature cards in Trello or Waffle.io. Each feature card should represent an independent task that a single developer could work on for a few hours to a day.
 Estimate the difficulty of each feature in relation to the others. Label the difficulty.
 * Identify blockers and prerequisites for each feature (i.e. to build x, y must be complete)
-> Renter Account features
-> Renters to enter & update their product
-> Rent-able Product features
-> Rentee Account features
-> Rentees to browse, rent, and return a product
+> * Renter Account features
+> * Renters to enter & update their product
+> * Rent-able Product features
+> * Rentee Account features
+> * Rentees to browse, rent, and return a product
 
 * Web application that allows Renters to enter & update their product:
 > Availability
