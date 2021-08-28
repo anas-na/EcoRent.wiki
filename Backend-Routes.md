@@ -4,8 +4,8 @@ Backend Routes Table
 | ----------- | ---------- | ------ | ------ |
 | POST        | Users      | CREATE | /users |
 | GET         | Users      | SHOW   | /users/:id |
-| GET         | Users      | CREATE | /users |
-| POST        | Users      | CREATE | /users |
-| POST        | Users      | CREATE | /users |
-| POST        | Users      | CREATE | /users |
-| POST        | Users      | CREATE | /users |
+| GET         | Categories | GET    | /categories |
+| GET         | SubCategories| GET  | /categories/subcategories |
+| GET         | SubCategories| GET  | /categories/subcategories/:id |
+| POST        | SubCategories | CREATE | /categories/subcategories |
+| DELETE      | SubCategories | DESTROY |	/categories/subcategories/:id |
