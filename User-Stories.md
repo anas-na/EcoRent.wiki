@@ -1,3 +1,5 @@
+### MVP Stories:
+
 1. As a user, I want to borrow/rent an item  so that I can use it for a period of time and return it.
 
 2. As the rentee, I want to search by categories and keywords so that it’s easier to find products.
