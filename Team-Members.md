@@ -1,7 +1,7 @@
 ### Team Members
 
-*** Adam Tahiri**
-*** Anas Nahil**
-*** Carina Taveras**
-*** Demi Jobi**
-*** Vanessa Watson**
+Adam Tahiri
+Anas Nahil
+Carina Taveras
+Demi Job
+Vanessa Watson
