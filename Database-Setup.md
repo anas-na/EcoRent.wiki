@@ -12,10 +12,15 @@
 | ------------- | ------------- | ----------- |
 | name	| TEXT	| not null | 
 
-### categories/subcategories
+### items
 | Column Name	| Datatype	| Constraints |
 | ------------- | ------------- | ----------- |
 | name	| TEXT	| not null | 
 | description	| TEXT	| not null |
 | location	| TEXT	| not null |
 | price | INT	| not null |
+
+### category_items
+| Column Name	| Datatype	| Constraints |
+| ------------- | ------------- | ----------- |
+| category_id | INT | Foreign Key(REF:categories.id) |
