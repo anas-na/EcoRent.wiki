@@ -12,44 +12,44 @@ Estimate the difficulty of each feature in relation to the others. Label the dif
 > * Rentees to browse, rent, and return a product
 
 * Web application that allows Renters to enter & update their product:
-> Availability
-> Image
-> Price
-> Location
-> Delivery method / in-person pickup
-> Submit feedback
-> Review Rentee
+> * Availability
+> * Image
+> * Price
+> * Location
+> * Delivery method / in-person pickup
+> * Submit feedback
+> * Review Rentee
 > Process refund 
-> Request damages
+> * Request damages
 * Web application that allows Rentees to browse, rent, and return a product:
-> View image
-> View price
-> View availability
-> View location / delivery status
-> Return item
-> Obtain return materials (packaging, labels, etc.)
-> Submit customer feedback
-> Review Renter
-> Review product
-> Request refund
+> * View image
+> * View price
+> * View availability
+> * View location / delivery status
+> * Return item
+> * Obtain return materials (packaging, labels, etc.)
+> * Submit customer feedback
+> * Review Renter
+> * Review product
+> * Request refund
 * Rent-able Product features:
-> Category Searching
-> Location searching?
-> Image
-> Multiple side views?
-> Videos?
-> Availability
-> Return product
-> Shipping/delivery information
-> Product Reviews & Rating
-> Renter Reviews & Rating
+> * Category Searching
+> * Location searching?
+> * Image
+> * Multiple side views?
+> * Videos?
+> * Availability
+> * Return product
+> * Shipping/delivery information
+> * Product Reviews & Rating
+> * Renter Reviews & Rating
 * Rentee Account features
-> View rental history
-> View reviews & rating
-> Extend rental
-> Reply to / Comment on reviews 
+> * View rental history
+> * View reviews & rating
+> * Extend rental
+> * Reply to / Comment on reviews 
 * Renter Account features
-> View rental history
-> View reviews & rating
-> Manage rental
-> Reply to / Comment on reviews 
+> * View rental history
+> * View reviews & rating
+> * Manage rental
+> * Reply to / Comment on reviews 
