@@ -8,12 +8,13 @@
 | name	| VARCHAR(100)  | not null |
 
 ### categories
-| Column Name	| Datatype	| Constraints|
+| Column Name	| Datatype	| Constraints |
+| ------------- | ------------- | ----------- |
 | make	| TEXT	| not null | 
 | model	| TEXT	| not null |
 | year	| INT	| not null |
-| mileage	| INT	   |
-| color	| TEXT	|
+| mileage| INT	| |
+| color	| TEXT	| |
 | vin	| VARCHAR(55)	| not null |
-| doors	| INT	|
+| doors	| INT	| |
 | transmission	| ENUM	| [manual, automatic] |
