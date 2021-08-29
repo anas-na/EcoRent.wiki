@@ -7,6 +7,11 @@
 | pw_hash |	TEXT	| not null |
 | name	| VARCHAR(100)  | not null |
 
+### categories 
+|Column Name	|Datatype	|Constraints |
+| ------------- | ------------- | ---------- |
+| name | TEXT | not null |
+
 ### items
 | Column Name	| Datatype	| Constraints |
 | ------------- | ------------- | ----------- |
