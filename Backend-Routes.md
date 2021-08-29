@@ -7,6 +7,6 @@
 | GET         | Categories | GET    | /categories |
 | GET         | Items      | GET  | /categories/items |
 | GET         | Items      | GET  | /categories/item/:id |
-| POST        | Items      | CREATE | /categories/items |
-| PUT         | Items      | UPDATE | /categories/items/:id |
-| DELETE      | Items      | DESTROY |	/categories/items/:id |
+| POST        | Items      | CREATE | /categories/item |
+| PUT         | Items      | UPDATE | /categories/item/:id |
+| DELETE      | Items      | DESTROY |	/categories/item/:id |
