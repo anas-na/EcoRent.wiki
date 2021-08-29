@@ -20,8 +20,15 @@
 | location	| TEXT	| not null |
 | price | INT	| not null |
 
+### transactions
+| Column Name	| Datatype	| Constraints |
+| ------------- | ------------- | ----------- |
+| item_id | INT | Foreign Key(REF:items.id) |
+| renter_id | INT | Foreign Key(REF:users.id) |
+
 ### category_items
 | Column Name	| Datatype	| Constraints |
 | ------------- | ------------- | ----------- |
 | category_id | INT | Foreign Key(REF:categories.id) |
 | item_id     | INT | Foreign Key(REF:items.id) |
+
