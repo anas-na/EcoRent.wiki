@@ -3,10 +3,10 @@
 | Http Method | Controller | Action | URL    |
 | ----------- | ---------- | ------ | ------ |
 | POST        | Users      | CREATE | /users |
-| GET         | Users      | SHOW   | /user/:id |
+| GET         | User      | SHOW   | /users/:id |
 | GET         | Categories | GET    | /categories |
 | GET         | Items      | GET  | /categories/items |
-| GET         | Items      | GET  | /categories/item/:id |
-| POST        | Items      | CREATE | /categories/item |
-| PUT         | Items      | UPDATE | /categories/item/:id |
-| DELETE      | Items      | DESTROY |	/categories/item/:id |
+| GET         | Item      | GET  | /categories/items/:id |
+| POST        | Item      | CREATE | /categories/items |
+| PUT         | Item      | UPDATE | /categories/items/:id |
+| DELETE      | Item      | DESTROY |	/categories/items/:id |
