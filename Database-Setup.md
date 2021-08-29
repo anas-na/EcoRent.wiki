@@ -24,3 +24,4 @@
 | Column Name	| Datatype	| Constraints |
 | ------------- | ------------- | ----------- |
 | category_id | INT | Foreign Key(REF:categories.id) |
+| item_id     | INT | Foreign Key(REF:items.id) |
